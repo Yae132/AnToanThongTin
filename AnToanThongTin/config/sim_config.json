@@ -1,0 +1,37 @@
+{
+    "pow": {
+        "num_nodes": 5,
+        "difficulty": 3,
+        "num_blocks": 5
+    },
+    "pos": {
+        "validators": {
+            "Node_A": 50,
+            "Node_B": 30,
+            "Node_C": 15,
+            "Node_D": 5
+        },
+        "num_blocks": 10
+    },
+    "attack_51": {
+        "attacker_hashrates": [
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.45,
+            0.5,
+            0.55,
+            0.6
+        ],
+        "confirmations_k": [
+            1,
+            2,
+            3,
+            6,
+            10
+        ],
+        "num_trials": 1000,
+        "defense_checkpoint_depth": 6
+    }
+}

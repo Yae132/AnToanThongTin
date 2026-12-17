@@ -1,0 +1,150 @@
+==============================================================================
+NHẬT KÝ MÔ PHỎNG TẤN CÔNG 51% & KỊCH BẢN PHÒNG THỦ (ĐỀ TÀI 29)
+Tác giả: Lê Trung Hậu | Thời gian chạy: 2026-12-05 20:18:51
+==============================================================================
+
+[1] THÔNG SỐ CẤU HÌNH MÔ PHỎNG
+  - Tỷ lệ sức mạnh kẻ tấn công (q): ['10%', '20%', '30%', '40%', '45%', '50%', '55%', '60%']
+  - Số block xác nhận (k)         : [1, 2, 3, 6, 10]
+  - Số lượt thử mỗi cặp (q, k)    : 1000
+  - Ngưỡng Checkpoint phòng thủ   : k >= 6 (Finality / Max Reorg Depth)
+
+[2] KẾT QUẢ TRƯỚC KHI PHÒNG THỦ (MÔ PHỎNG vs LÝ THUYẾT NAKAMOTO)
+------------------------------------------------------------------------------
+  q (%) |    k |   Lý thuyết (%) |    Mô phỏng (%) |  Chênh lệch (%)
+------------------------------------------------------------------------------
+    10% |    1 |          20.46% |          18.50% |           1.96%
+    10% |    2 |           5.10% |           5.30% |           0.20%
+    10% |    3 |           1.32% |           1.70% |           0.38%
+    10% |    6 |           0.02% |           0.10% |           0.08%
+    10% |   10 |           0.00% |           0.00% |           0.00%
+    20% |    1 |          41.59% |          39.10% |           2.49%
+    20% |    2 |          20.39% |          19.60% |           0.79%
+    20% |    3 |          10.32% |          10.00% |           0.32%
+    20% |    6 |           1.43% |           2.20% |           0.77%
+    20% |   10 |           0.11% |           0.10% |           0.01%
+    30% |    1 |          62.77% |          61.10% |           1.67%
+    30% |    2 |          44.57% |          45.00% |           0.43%
+    30% |    3 |          32.46% |          34.30% |           1.84%
+    30% |    6 |          13.21% |          16.40% |           3.19%
+    30% |   10 |           4.17% |           6.50% |           2.33%
+    40% |    1 |          82.89% |          79.30% |           3.59%
+    40% |    2 |          73.64% |          70.00% |           3.64%
+    40% |    3 |          66.42% |          66.00% |           0.42%
+    40% |    6 |          50.40% |          47.40% |           3.00%
+    40% |   10 |          36.00% |          38.10% |           2.10%
+    45% |    1 |          91.98% |          91.00% |           0.98%
+    45% |    2 |          87.77% |          83.70% |           4.07%
+    45% |    3 |          84.44% |          81.30% |           3.14%
+    45% |    6 |          76.61% |          74.90% |           1.71%
+    45% |   10 |          68.54% |          66.20% |           2.34%
+    50% |    1 |         100.00% |          98.70% |           1.30%
+    50% |    2 |         100.00% |          98.30% |           1.70%
+    50% |    3 |         100.00% |          97.70% |           2.30%
+    50% |    6 |         100.00% |          97.90% |           2.10%
+    50% |   10 |         100.00% |          95.90% |           4.10%
+    55% |    1 |         100.00% |         100.00% |           0.00%
+    55% |    2 |         100.00% |         100.00% |           0.00%
+    55% |    3 |         100.00% |         100.00% |           0.00%
+    55% |    6 |         100.00% |         100.00% |           0.00%
+    55% |   10 |         100.00% |         100.00% |           0.00%
+    60% |    1 |         100.00% |         100.00% |           0.00%
+    60% |    2 |         100.00% |         100.00% |           0.00%
+    60% |    3 |         100.00% |         100.00% |           0.00%
+    60% |    6 |         100.00% |         100.00% |           0.00%
+    60% |   10 |         100.00% |         100.00% |           0.00%
+
+[3] KẾT QUẢ SAU KHI BẬT PHÒNG THỦ CHECKPOINT (checkpoint_depth = 6)
+------------------------------------------------------------------------------
+  q (%) |    k |   Trước PT (%) |     Sau PT (%) | Trạng thái phòng thủ     
+------------------------------------------------------------------------------
+    10% |    1 |         18.50% |         18.00% | Rủi ro (cần tăng k >= 6) 
+    10% |    2 |          5.30% |          4.80% | Rủi ro (cần tăng k >= 6) 
+    10% |    3 |          1.70% |          1.40% | Rủi ro (cần tăng k >= 6) 
+    10% |    6 |          0.10% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    10% |   10 |          0.00% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    20% |    1 |         39.10% |         36.00% | Rủi ro (cần tăng k >= 6) 
+    20% |    2 |         19.60% |         20.50% | Rủi ro (cần tăng k >= 6) 
+    20% |    3 |         10.00% |         11.50% | Rủi ro (cần tăng k >= 6) 
+    20% |    6 |          2.20% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    20% |   10 |          0.10% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    30% |    1 |         61.10% |         60.90% | Rủi ro (cần tăng k >= 6) 
+    30% |    2 |         45.00% |         46.40% | Rủi ro (cần tăng k >= 6) 
+    30% |    3 |         34.30% |         33.20% | Rủi ro (cần tăng k >= 6) 
+    30% |    6 |         16.40% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    30% |   10 |          6.50% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    40% |    1 |         79.30% |         80.70% | Rủi ro (cần tăng k >= 6) 
+    40% |    2 |         70.00% |         70.80% | Rủi ro (cần tăng k >= 6) 
+    40% |    3 |         66.00% |         63.70% | Rủi ro (cần tăng k >= 6) 
+    40% |    6 |         47.40% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    40% |   10 |         38.10% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    45% |    1 |         91.00% |         90.70% | Rủi ro (cần tăng k >= 6) 
+    45% |    2 |         83.70% |         84.20% | Rủi ro (cần tăng k >= 6) 
+    45% |    3 |         81.30% |         80.90% | Rủi ro (cần tăng k >= 6) 
+    45% |    6 |         74.90% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    45% |   10 |         66.20% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    50% |    1 |         98.70% |         98.30% | Rủi ro (cần tăng k >= 6) 
+    50% |    2 |         98.30% |         98.50% | Rủi ro (cần tăng k >= 6) 
+    50% |    3 |         97.70% |         97.80% | Rủi ro (cần tăng k >= 6) 
+    50% |    6 |         97.90% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    50% |   10 |         95.90% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    55% |    1 |        100.00% |        100.00% | Rủi ro (cần tăng k >= 6) 
+    55% |    2 |        100.00% |        100.00% | Rủi ro (cần tăng k >= 6) 
+    55% |    3 |        100.00% |        100.00% | Rủi ro (cần tăng k >= 6) 
+    55% |    6 |        100.00% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    55% |   10 |        100.00% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    60% |    1 |        100.00% |        100.00% | Rủi ro (cần tăng k >= 6) 
+    60% |    2 |        100.00% |        100.00% | Rủi ro (cần tăng k >= 6) 
+    60% |    3 |        100.00% |        100.00% | Rủi ro (cần tăng k >= 6) 
+    60% |    6 |        100.00% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+    60% |   10 |        100.00% |          0.00% | CHẶN ĐỨNG (Checkpoint)   
+
+[4] CƠ CHẾ GIÁM SÁT TẬP TRUNG HASHRATE / STAKE (CẢNH BÁO SỚM >= 40%)
+------------------------------------------------------------------------------
+  - q =   10% -> [NORMAL  ] Phân bổ sức mạnh an toàn (10% < 40%).
+  - q =   20% -> [NORMAL  ] Phân bổ sức mạnh an toàn (20% < 40%).
+  - q =   30% -> [NORMAL  ] Phân bổ sức mạnh an toàn (30% < 40%).
+  - q =   40% -> [WARNING ] Tập trung sức mạnh cao (40% >= 40%), cần tăng số xác nhận k.
+  - q =   45% -> [WARNING ] Tập trung sức mạnh cao (45% >= 40%), cần tăng số xác nhận k.
+  - q =   50% -> [CRITICAL] Nguy cơ tấn công 51% trực tiếp (sức mạnh 50% >= 50%).
+  - q =   55% -> [CRITICAL] Nguy cơ tấn công 51% trực tiếp (sức mạnh 55% >= 50%).
+  - q =   60% -> [CRITICAL] Nguy cơ tấn công 51% trực tiếp (sức mạnh 60% >= 50%).
+
+[5] MINH HỌA DIỄN BIẾN 1 LƯỢT TẤN CÔNG (TRƯỚC vs SAU PHÒNG THỦ)
+------------------------------------------------------------------------------
+* Kịch bản A (Không phòng thủ): q = 55%, k = 3
+  Step 01: Honest   tìm thấy block -> Honest=1, Attacker=0
+  Step 02: Honest   tìm thấy block -> Honest=2, Attacker=0
+  Step 03: Honest   tìm thấy block -> Honest=3, Attacker=0
+  Step 04: Honest   tìm thấy block -> Honest=4, Attacker=0
+  Step 05: Attacker tìm thấy block -> Honest=4, Attacker=1
+  Step 06: Honest   tìm thấy block -> Honest=5, Attacker=1
+  Step 07: Honest   tìm thấy block -> Honest=6, Attacker=1
+  Step 08: Attacker tìm thấy block -> Honest=6, Attacker=2
+  Step 09: Honest   tìm thấy block -> Honest=7, Attacker=2
+  Step 10: Attacker tìm thấy block -> Honest=7, Attacker=3
+  Step 11: Attacker tìm thấy block -> Honest=7, Attacker=4
+  Step 12: Honest   tìm thấy block -> Honest=8, Attacker=4
+  Step 13: Attacker tìm thấy block -> Honest=8, Attacker=5
+  Step 14: Attacker tìm thấy block -> Honest=8, Attacker=6
+  Step 15: Honest   tìm thấy block -> Honest=9, Attacker=6
+  ... (15 bước tiếp theo)
+  => Kết quả: THÀNH CÔNG (Double-spend / Reorg thành công) (Honest=15, Attacker=15)
+
+* Kịch bản B (Có Checkpoint k >= 6): q = 55%, k = 6
+  Step 01: Attacker tìm thấy block -> Honest=0, Attacker=1
+  Step 02: Honest   tìm thấy block -> Honest=1, Attacker=1
+  Step 03: Honest   tìm thấy block -> Honest=2, Attacker=1
+  Step 04: Attacker tìm thấy block -> Honest=2, Attacker=2
+  Step 05: Honest   tìm thấy block -> Honest=3, Attacker=2
+  Step 06: Attacker tìm thấy block -> Honest=3, Attacker=3
+  Step 07: Honest   tìm thấy block -> Honest=4, Attacker=3
+  Step 08: Honest   tìm thấy block -> Honest=5, Attacker=3
+  Step 09: Attacker tìm thấy block -> Honest=5, Attacker=4
+  Step 10: Honest   tìm thấy block -> Honest=6, Attacker=4
+  => Kết quả: BỊ CHẶN BỞI CHECKPOINT (Từ chối Reorg vượt quá độ sâu cho phép) (Honest=6, Attacker=4)
+
+==============================================================================
+KẾT LUẬN: Việc kết hợp tăng số xác nhận k >= 6 với cơ chế Checkpoint Finality
+và giám sát tập trung hashrate giúp giảm thiểu triệt để rủi ro tấn công 51%.
+==============================================================================

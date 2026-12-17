@@ -1,0 +1,20 @@
+test_01_genesis_block (test_suite.TestDT29.test_01_genesis_block) ... ok
+test_02_nakamoto_q_zero (test_suite.TestDT29.test_02_nakamoto_q_zero) ... ok
+test_03_nakamoto_q_half (test_suite.TestDT29.test_03_nakamoto_q_half) ... ok
+test_04_nakamoto_q_above_half (test_suite.TestDT29.test_04_nakamoto_q_above_half) ... ok
+test_05_reference_value (test_suite.TestDT29.test_05_reference_value) ... ok
+test_06_zero_confirmations (test_suite.TestDT29.test_06_zero_confirmations) ... ok
+test_07_invalid_q (test_suite.TestDT29.test_07_invalid_q) ... ok
+test_08_invalid_z (test_suite.TestDT29.test_08_invalid_z) ... ok
+test_09_probability_decreases_with_confirmations (test_suite.TestDT29.test_09_probability_decreases_with_confirmations) ... ok
+test_10_probability_increases_with_hashrate (test_suite.TestDT29.test_10_probability_increases_with_hashrate) ... ok
+test_11_reject_wrong_previous_hash (test_suite.TestDT29.test_11_reject_wrong_previous_hash) ... ok
+test_12_detect_tampering (test_suite.TestDT29.test_12_detect_tampering) ... ok
+test_13_plot_png (test_suite.TestDT29.test_13_plot_png) ... ok
+test_14_plot_empty (test_suite.TestDT29.test_14_plot_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.308s
+
+OK
+[Visualizer] Đã lưu biểu đồ: C:\Users\ADMIN\AppData\Local\Temp\tmpq_7we0vn\chart.png
